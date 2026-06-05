@@ -10,20 +10,8 @@ I specialize in breaking things while trying to learn complex data analytics and
 ### 🧠 [Mindfulness Slip Log](https://amranbuilds.github.io/mindfulness-slip-log/)
 *I designed this web application to track my mindfulness lapses in an effort to gather data to analyze.*
 
-### 🐔 [Fermi-Estimation-Math-Helper](https://fermi-estimation-animal-advocacy-jtjqbw4ymrtzn6xtw6knf6.streamlit.app/)
-*I used the Streamlit web app to calculate the total number of chickens inside an industrial agricultural facility using Fermi estimation.*
-
-### 🤖 [Machine Learning Concepts: Classification](https://demo-ml-classification-5baatqwmge5gnj6gebk6sw.streamlit.app/)
-*This Streamlit application explains binary classification, showing how computers make "yes or no" decisions by sorting data into two specific buckets.*
-
-### 📈 [Contingency Planning Optimization: Linear Programming](https://n-1-demo-f8sm7cvon8po9chufu6lk7.streamlit.app/)
-*This was a tool to both help me understand n-1 contingency planning (Math330 Linear Optimization) and to learn how to use GitHub.*
-
 ### 🌱 [Community Garden Crop Yield Optimization](https://amranbuilds.github.io/R-Project-Community-Garden-Crop-Yield-Optimization/)
 *This R-based linear programming model determines the optimal spatial allocation for community garden crops to maximize nutritional yield.*
-
-### 🐧 [Palmer Penguins: Exploratory Data Analysis](https://github.com/AmranBuilds/penguin-data-analysis)
-*A beginner-friendly Python project demonstrating data cleaning, categorical analysis, and visualization using Pandas and Seaborn.*
 
 ---
 
