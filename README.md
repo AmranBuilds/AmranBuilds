@@ -7,11 +7,7 @@ I specialize in breaking things while trying to learn complex data analytics and
 
 ## 🚀 Featured Projects
 
-### 🧠 [Mindfulness Slip Log](https://amranbuilds.github.io/mindfulness-slip-log/)
-*I designed this web application to track my mindfulness lapses in an effort to gather data to analyze.*
 
-### 🌱 [Community Garden Crop Yield Optimization](https://amranbuilds.github.io/R-Project-Community-Garden-Crop-Yield-Optimization/)
-*This R-based linear programming model determines the optimal spatial allocation for community garden crops to maximize nutritional yield.*
 
 ---
 
